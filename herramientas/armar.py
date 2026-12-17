@@ -57,6 +57,7 @@ NOMBRES = {c[0]: c[1] for c in CALCS}
 GUIAS = [
     # slug (dentro de guias/), título corto, descripción, calculadoras relacionadas
     ('feriados-2026', 'Feriados 2026 en Argentina', 'Calendario completo, fines de semana largos y los que quedan en el año.', ['dias-habiles', 'vacaciones', 'horas-extra']),
+    ('feriados-2027', 'Feriados 2027 en Argentina', 'Calendario completo y fines de semana largos del año que viene.', ['dias-habiles', 'vacaciones', 'horas-extra']),
     ('aguinaldo-diciembre-2026', 'Aguinaldo de diciembre 2026', 'Cuándo se cobra, cómo se calcula y ejemplos con números.', ['aguinaldo', 'sueldo-neto', 'vacaciones']),
     ('como-calcular-indemnizacion', 'Cómo calcular la indemnización por despido', 'Qué te corresponde rubro por rubro si te despiden sin causa.', ['indemnizacion', 'vacaciones', 'aguinaldo']),
     ('cuotas-o-contado', '¿Conviene pagar en cuotas o de contado?', 'Cómo decidir con inflación, cuotas sin interés y descuentos.', ['cuotas', 'inflacion', 'prestamo']),

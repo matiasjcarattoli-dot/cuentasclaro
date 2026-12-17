@@ -1030,17 +1030,13 @@ page('guias/feriados-2026', 'Feriados 2026 en Argentina: calendario completo y f
  'Todos los feriados 2026 en Argentina: inamovibles, trasladables, días no laborables, el feriado del 9 de noviembre por la visita del Papa y los fines de semana largos que quedan.',
  nombre='Feriados 2026', articulo=True, relacionadas=_rel('feriados-2026'), body='<h1>Feriados 2026 en Argentina</h1>' + '''
 <p class="lead">El calendario completo de feriados nacionales y días no laborables de 2026, con los fines de semana largos que quedan en el año.</p>
-<p class="note">Actualizado el 4 de noviembre de 2026.</p>
+<p class="note">Actualizado el 17 de diciembre de 2026.</p>
 <h2>Lo que queda de 2026</h2>
 <ul>
-<li><strong>Lunes 9 de noviembre:</strong> feriado nacional por la visita del Papa León XIV (Decreto 1103/2026). Fin de semana largo del 7 al 9.</li>
-<li><strong>Martes 10 de noviembre:</strong> feriado solo en la Ciudad de Buenos Aires y en Córdoba.</li>
-<li><strong>Miércoles 11 de noviembre:</strong> feriado solo en la provincia de Buenos Aires.</li>
-<li><strong>Lunes 23 de noviembre:</strong> Día de la Soberanía Nacional (trasladado del viernes 20). Fin de semana largo del 21 al 23.</li>
-<li><strong>Lunes 7 de diciembre:</strong> día no laborable con fines turísticos.</li>
-<li><strong>Martes 8 de diciembre:</strong> Inmaculada Concepción. Con el puente, fin de semana largo de cuatro días, del 5 al 8.</li>
-<li><strong>Viernes 25 de diciembre:</strong> Navidad. Fin de semana largo del 25 al 27.</li>
+<li><strong>Viernes 25 de diciembre:</strong> Navidad, el último feriado del año. Fin de semana largo del 25 al 27.</li>
+<li>El <strong>24</strong> y el <strong>31 de diciembre</strong> no son feriados nacionales: son días hábiles, aunque muchas empresas trabajan medio día.</li>
 </ul>
+<p>Mirá también los <a href="../feriados-2027/">feriados 2027</a>.</p>
 <h2>Calendario completo de feriados 2026</h2>
 ''' + _filas_fer([
  ('Jueves 1 de enero', 'Año Nuevo', 'Inamovible'), ('Lunes 16 y martes 17 de febrero', 'Carnaval', 'Inamovible'),
@@ -1065,7 +1061,7 @@ page('guias/feriados-2026', 'Feriados 2026 en Argentina: calendario completo y f
 ''', faq=[
  ('¿El 9 de noviembre de 2026 es feriado?', 'Sí. El Decreto 1103/2026 lo declaró feriado nacional por la visita del Papa León XIV. El 10 es feriado solo en CABA y Córdoba, y el 11 solo en la provincia de Buenos Aires.'),
  ('¿El 7 de diciembre de 2026 es feriado?', 'No: es un día no laborable con fines turísticos. En el sector privado decide el empleador.'),
- ('¿Cuántos fines de semana largos quedan en 2026?', 'Desde noviembre quedan cuatro: del 7 al 9 de noviembre, del 21 al 23 de noviembre, del 5 al 8 de diciembre y del 25 al 27 de diciembre.'),
+ ('¿Cuántos fines de semana largos quedan en 2026?', 'Queda uno: el de Navidad, del viernes 25 al domingo 27 de diciembre.'),
 ])
 
 page('guias/aguinaldo-diciembre-2026', 'Aguinaldo diciembre 2026: cuándo se cobra y cómo calcularlo',
@@ -1073,7 +1069,7 @@ page('guias/aguinaldo-diciembre-2026', 'Aguinaldo diciembre 2026: cuándo se cob
  nombre='Aguinaldo de diciembre 2026', articulo=True, relacionadas=_rel('aguinaldo-diciembre-2026'), body='''
 <h1>Aguinaldo de diciembre 2026: cuándo se cobra y cuánto te toca</h1>
 <p class="lead">Todo lo que tenés que saber sobre la segunda cuota del aguinaldo: fecha de pago, cómo se calcula y ejemplos.</p>
-<p class="note">Actualizado el 4 de noviembre de 2026.</p>
+<p class="note">Actualizado el 17 de diciembre de 2026.</p>
 <h2>¿Cuándo se cobra el aguinaldo de diciembre 2026?</h2>
 <p>La segunda cuota del aguinaldo (o SAC, sueldo anual complementario) vence el <strong>viernes 18 de diciembre de 2026</strong>. Los empleadores tienen un plazo de gracia de <strong>4 días hábiles</strong>, así que el pago puede llegar hasta el <strong>jueves 24 de diciembre</strong>.</p>
 <h2>¿Cómo se calcula?</h2>
@@ -1654,10 +1650,10 @@ page('guias/recategorizacion-monotributo', 'Recategorización del monotributo: c
 ])
 
 # ---------- JUBILACIÓN ----------
-# Valores de ANSES de noviembre 2026 (movilidad 1,93 %, Res. ANSES 304/2026; bono Decreto 1296/2026). Actualizar todos los meses.
-JUB = {'mes': 'noviembre de 2026', 'minimo': 444158.46, 'maximo': 2988765.82, 'bono': 70000, 'aumento': 1.93}
-page('jubilacion', 'Calculadora de jubilación: haber, bono de ANSES y aguinaldo (noviembre 2026)',
- 'Calculá cuánto cobra un jubilado de ANSES con el bono de $70.000, el aumento por movilidad y el medio aguinaldo de diciembre. Valores de noviembre de 2026.',
+# Valores de ANSES de diciembre 2026 (movilidad 2,17 %, Res. ANSES 327/2026; bono Decreto 1432/2026). Actualizar todos los meses.
+JUB = {'mes': 'diciembre de 2026', 'minimo': 453796.70, 'maximo': 3053622.04, 'bono': 70000, 'aumento': 2.17}
+page('jubilacion', 'Calculadora de jubilación: haber, bono de ANSES y aguinaldo (diciembre 2026)',
+ 'Calculá cuánto cobra un jubilado de ANSES con el bono de $70.000, el aumento por movilidad y el medio aguinaldo de diciembre. Valores de diciembre de 2026.',
  nombre='Jubilación, bono y aguinaldo', body=f'''
 <h1>Calculadora de jubilación, bono y aguinaldo</h1>
 <p class="lead">Poné tu haber de ANSES y te decimos cuánto te corresponde de bono, cuánto cobrás en total y cuánto vas a cobrar de aguinaldo.</p>
@@ -1665,20 +1661,20 @@ page('jubilacion', 'Calculadora de jubilación: haber, bono de ANSES y aguinaldo
 <label>Haber bruto mensual ($) <small>lo que figura en tu recibo, sin el bono</small><input id="haber" type="number" inputmode="decimal" min="0" value="{JUB['minimo']}"></label>
 <label>Aumento del mes próximo (%) <small>opcional, cuando ANSES lo anuncie</small><input id="aum" type="number" inputmode="decimal" step="0.01" value="0"></label>
 <div id="res" class="result"></div>
-<p class="note">Valores de {JUB['mes']}: haber mínimo $ 444.158,46, haber máximo $ 2.988.765,82 y bono de hasta $ 70.000. Confirmá los montos en ANSES.</p>
+<p class="note">Valores de {JUB['mes']}: haber mínimo $ 453.796,70, haber máximo $ 3.053.622,04 y bono de hasta $ 70.000. Confirmá los montos en ANSES.</p>
 </div>
 <div class="article">
 <h2>¿Cómo se calcula el bono para jubilados?</h2>
-<p>Quienes cobran la <strong>jubilación mínima o menos</strong> reciben el bono completo de $70.000. Quienes cobran un poco más reciben un bono <strong>proporcional</strong>, para que nadie quede por debajo de la mínima más el bono: en {JUB['mes']}, $ 514.158,46. Si tu haber supera ese monto, no cobrás bono.</p>
+<p>Quienes cobran la <strong>jubilación mínima o menos</strong> reciben el bono completo de $70.000. Quienes cobran un poco más reciben un bono <strong>proporcional</strong>, para que nadie quede por debajo de la mínima más el bono: en {JUB['mes']}, $ 523.796,70. Si tu haber supera ese monto, no cobrás bono.</p>
 <h2>¿Cómo aumentan las jubilaciones?</h2>
-<p>Desde 2024, los haberes se actualizan <strong>todos los meses según la inflación</strong> (IPC del INDEC), con dos meses de desfase. Por ejemplo, el aumento de noviembre de 2026 ({str(JUB['aumento']).replace('.', ',')} %) corresponde a la inflación de septiembre.</p>
+<p>Desde 2024, los haberes se actualizan <strong>todos los meses según la inflación</strong> (IPC del INDEC), con dos meses de desfase. Por ejemplo, el aumento de diciembre de 2026 ({str(JUB['aumento']).replace('.', ',')} %) corresponde a la inflación de octubre.</p>
 <h2>Aguinaldo de jubilados</h2>
 <p>El medio aguinaldo equivale al <strong>50 % del haber más alto</strong> del semestre. Se paga junto con el haber de junio y el de diciembre. El bono <strong>no</strong> se tiene en cuenta para calcularlo.</p>
 <h3>Descuentos</h3>
 <p>ANSES descuenta del haber el aporte al PAMI y, si corresponde, otras retenciones. El bono no tiene descuentos. Esta calculadora muestra montos brutos.</p>
 </div>
 ''', faq=[
- ('¿Cuánto cobra un jubilado de la mínima en noviembre de 2026?', 'El haber mínimo es de $444.158,46 y, con el bono de $70.000, el total es de $514.158,46.'),
+ ('¿Cuánto cobra un jubilado de la mínima en diciembre de 2026?', 'El haber mínimo es de $453.796,70 y, con el bono de $70.000, el total es de $523.796,70. Además cobra el medio aguinaldo, de $226.898,35.'),
  ('¿El bono de $70.000 se cobra con el aguinaldo?', 'El bono se paga aparte y no forma parte del cálculo del aguinaldo, que es el 50 % del mejor haber del semestre.'),
  ('¿Cuándo se cobra el aguinaldo de los jubilados?', 'Junto con el haber de diciembre, según el calendario de pagos de ANSES que va por terminación de DNI.'),
 ], script='''
@@ -2411,3 +2407,44 @@ page('contacto', 'Contacto', 'Escribinos para consultas, sugerencias de calculad
 <p>Conocé más sobre el sitio en <a href="../acerca/">Acerca de</a>.</p>
 </div>
 ''')
+
+
+page('guias/feriados-2027', 'Feriados 2027 en Argentina: calendario completo y fines de semana largos',
+ 'Todos los feriados nacionales de 2027 en Argentina, inamovibles y trasladables, Semana Santa, Carnaval y los fines de semana largos del año.',
+ nombre='Feriados 2027', articulo=True, relacionadas=_rel('feriados-2027'), body='<h1>Feriados 2027 en Argentina</h1>' + '''
+<p class="lead">El calendario de feriados nacionales de 2027, con los fines de semana largos para planificar el año.</p>
+<p class="note">Actualizado el 17 de diciembre de 2026. Los días no laborables con fines turísticos ("puentes") de 2027 todavía no fueron fijados por el Gobierno: los vamos a sumar cuando se publiquen en el Boletín Oficial.</p>
+<h2>Calendario de feriados 2027</h2>
+''' + _filas_fer([
+ ('Viernes 1 de enero', 'Año Nuevo', 'Inamovible'), ('Lunes 8 y martes 9 de febrero', 'Carnaval', 'Inamovible'),
+ ('Miércoles 24 de marzo', 'Día Nacional de la Memoria por la Verdad y la Justicia', 'Inamovible'),
+ ('Jueves 25 de marzo', 'Jueves Santo', 'No laborable'), ('Viernes 26 de marzo', 'Viernes Santo', 'Inamovible'),
+ ('Viernes 2 de abril', 'Día del Veterano y de los Caídos en Malvinas', 'Inamovible'),
+ ('Sábado 1 de mayo', 'Día del Trabajador', 'Inamovible'), ('Martes 25 de mayo', 'Revolución de Mayo', 'Inamovible'),
+ ('Domingo 20 de junio', 'Paso a la Inmortalidad del Gral. Belgrano', 'Inamovible'),
+ ('Lunes 21 de junio', 'Paso a la Inmortalidad del Gral. Güemes (del 17/6)', 'Trasladable'),
+ ('Viernes 9 de julio', 'Día de la Independencia', 'Inamovible'),
+ ('Lunes 16 de agosto', 'Paso a la Inmortalidad del Gral. San Martín (del 17/8)', 'Trasladable'),
+ ('Lunes 11 de octubre', 'Día del Respeto a la Diversidad Cultural (del 12/10)', 'Trasladable'),
+ ('Sábado 20 de noviembre', 'Día de la Soberanía Nacional', 'Trasladable'),
+ ('Miércoles 8 de diciembre', 'Inmaculada Concepción de María', 'Inamovible'),
+ ('Sábado 25 de diciembre', 'Navidad', 'Inamovible')]) + '''
+<h2>Fines de semana largos de 2027</h2>
+<ul>
+<li><strong>Del 1 al 3 de enero</strong> (Año Nuevo, viernes).</li>
+<li><strong>Del 6 al 9 de febrero</strong>: Carnaval, cuatro días.</li>
+<li><strong>Del 25 al 28 de marzo</strong>: Semana Santa, con el Jueves Santo no laborable.</li>
+<li><strong>Del 2 al 4 de abril</strong>: Malvinas cae viernes.</li>
+<li><strong>Del 19 al 21 de junio</strong>: Güemes se traslada al lunes 21.</li>
+<li><strong>Del 9 al 11 de julio</strong>: la Independencia cae viernes.</li>
+<li><strong>Del 14 al 16 de agosto</strong> y <strong>del 9 al 11 de octubre</strong>.</li>
+</ul>
+<p>Varios feriados de 2027 caen fin de semana (1 de mayo, 20 de junio, 20 de noviembre y 25 de diciembre), así que no suman días libres. El Día de la Soberanía (sábado 20 de noviembre) podría trasladarse por decreto.</p>
+<h2>¿Qué son los "puentes"?</h2>
+<p>El Gobierno puede fijar hasta tres días no laborables con fines turísticos por año, siempre lunes o viernes. En el sector público no se trabaja; en el privado decide cada empleador. Para 2027 todavía no fueron definidos.</p>
+<p>Para contar plazos que excluyen feriados, usá la <a href="../../dias-habiles/">calculadora de días hábiles</a>. Y si querés repasar el año que termina, mirá los <a href="../feriados-2026/">feriados 2026</a>.</p>
+''', faq=[
+ ('¿Cuántos feriados hay en 2027?', 'Hay 16 días de feriado nacional (contando los dos de Carnaval), más el Jueves Santo como día no laborable. Los puentes turísticos todavía no fueron fijados.'),
+ ('¿Cuándo es Carnaval 2027?', 'El lunes 8 y el martes 9 de febrero de 2027, con fin de semana largo del 6 al 9.'),
+ ('¿Cuándo es Semana Santa 2027?', 'El Jueves Santo es el 25 de marzo (no laborable) y el Viernes Santo el 26 de marzo (feriado). Pascua es el domingo 28.'),
+])
