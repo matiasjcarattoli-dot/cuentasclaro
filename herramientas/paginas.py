@@ -367,8 +367,22 @@ page('acerca', 'Acerca de Cuentas Claras', 'Quiénes somos y cómo hacemos las c
 <p>Cuentas Claras es un sitio de calculadoras gratuitas pensadas para resolver las cuentas de todos los días en Argentina: cuánto cobrás en mano, cuánto te toca de aguinaldo o de vacaciones, si te conviene un plazo fijo o pagar en cuotas, y a cuánto está el dólar.</p>
 <h2>Cómo hacemos los cálculos</h2>
 <p>Nos basamos en la Ley de Contrato de Trabajo (Ley 20.744), en la normativa vigente de aportes y en las fórmulas financieras que usan los bancos. En cada calculadora explicamos la fórmula y mostramos el detalle para que puedas verificar el resultado.</p>
+<h2>Quién hace Cuentas Claras</h2>
+<p>Cuentas Claras es un proyecto personal de Matías Carattoli, desde Argentina. Lo armé porque cada vez que tenía que calcular un aguinaldo, unas vacaciones o si convenía pagar en cuotas, terminaba buscando la fórmula en varios lugares distintos. La idea es juntar esas cuentas en un solo sitio, explicadas en castellano simple y sin pedirte ningún dato personal.</p>
+<h2>De dónde salen los datos</h2>
+<ul>
+<li><strong>Trabajo:</strong> Ley de Contrato de Trabajo (Ley 20.744), Ley 23.041 de aguinaldo y las resoluciones del Ministerio de Capital Humano.</li>
+<li><strong>Monotributo:</strong> las categorías y cuotas que publica ARCA.</li>
+<li><strong>Jubilaciones:</strong> los haberes mínimo y máximo, la movilidad y el bono que fija ANSES cada mes.</li>
+<li><strong>Casas particulares:</strong> la escala de la Comisión Nacional de Trabajo en Casas Particulares.</li>
+<li><strong>Feriados:</strong> el calendario oficial y los decretos de días no laborables.</li>
+<li><strong>Finanzas:</strong> las fórmulas de TNA, TEA, CFT y sistema francés que usan los bancos, y las tasas que informa el BCRA.</li>
+</ul>
+<h2>Cada cuánto se actualiza</h2>
+<p>Los valores que cambian seguido (jubilaciones, casas particulares, feriados) se revisan todos los meses, y el monotributo cada vez que ARCA publica las nuevas categorías, en febrero y agosto. Cada página indica la fecha de los datos que usa. Si ves un número desactualizado, escribinos y lo corregimos.</p>
 <h2>Aviso</h2>
 <p>Los resultados son estimaciones orientativas. Tu caso puede tener particularidades (convenio colectivo, adicionales, impuesto a las ganancias) que cambien el número final. Ante decisiones importantes, consultá a un contador o abogado laboral.</p>
+<p>El sitio se mantiene con publicidad de Google AdSense. Los anuncios no influyen en los resultados de las calculadoras ni en lo que recomendamos en las guías.</p>
 <h2>Contacto</h2>
 <p>¿Encontraste un error o querés proponer una calculadora nueva? Escribinos a <a href="mailto:matiasj.carattoli@gmail.com">matiasj.carattoli@gmail.com</a>. También podés usar la página de <a href="../contacto/">Contacto</a>.</p>
 </div>
@@ -2008,10 +2022,25 @@ page('edad', 'Calcular edad exacta: años, meses y días',
 </ul>
 <h3>¿Cómo se calcula?</h3>
 <p>Se cuentan los años completos desde la fecha de nacimiento, después los meses completos y por último los días que sobran. Los años bisiestos se tienen en cuenta automáticamente.</p>
+<h3>Un ejemplo paso a paso</h3>
+<p>Alguien que nació el 15 de junio de 1995 y quiere saber su edad al 10 de marzo de 2026:</p>
+<ol>
+<li><strong>Años:</strong> de junio de 1995 a junio de 2025 hay 30 años completos. El cumpleaños de 2026 todavía no llegó, así que no se suma uno más.</li>
+<li><strong>Meses:</strong> del 15 de junio de 2025 al 15 de febrero de 2026 hay 8 meses completos.</li>
+<li><strong>Días:</strong> del 15 de febrero al 10 de marzo de 2026 hay 23 días, porque febrero de 2026 tiene 28.</li>
+</ol>
+<p>Resultado: 30 años, 8 meses y 23 días. Por eso conviene usar la calculadora: el largo de cada mes cambia el resultado y es fácil equivocarse por uno o dos días.</p>
+<h3>Edades que importan en Argentina</h3>
+<ul>
+<li><strong>16 años:</strong> se puede votar de forma optativa y trabajar con autorización.</li>
+<li><strong>18 años:</strong> mayoría de edad, voto obligatorio y licencia de conducir sin autorización.</li>
+<li><strong>60 y 65 años:</strong> edad para jubilarse por el régimen general (mujeres y varones). Podés estimar tu haber con la <a href="../jubilacion/">calculadora de jubilación</a>.</li>
+</ul>
 </div>
 ''', faq=[
  ('¿Cómo calculo mi edad exacta?', 'Restá el año de nacimiento al año actual y, si todavía no pasó tu cumpleaños este año, restá uno más. La calculadora además te da los meses y días.'),
  ('¿Qué pasa si nací un 29 de febrero?', 'En los años que no son bisiestos, se suele considerar que el cumpleaños es el 1 de marzo (o el 28 de febrero, según el uso).'),
+ ('¿Puedo calcular la edad que tenía alguien en una fecha del pasado?', 'Sí. Cambiá el campo "Calcular al día" por la fecha que te interesa, por ejemplo la de un trámite o un contrato, y la calculadora te da la edad exacta a ese día.'),
 ], script='''
 const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 if (!$('#ref').value) $('#ref').value = iso(new Date());
@@ -2057,9 +2086,21 @@ page('dias-entre-fechas', 'Calculadora de días entre fechas y sumar días a una
 <li>Contar cuántos días duró algo.</li>
 </ul>
 <p>Si el plazo es en <strong>días hábiles</strong> (sin fines de semana ni feriados), usá la <a href="../dias-habiles/">calculadora de días hábiles</a>.</p>
+<h3>Cómo se cuentan los días</h3>
+<p>La cuenta es la diferencia entre las dos fechas: del 1 al 10 de marzo hay 9 días. Si el plazo dice "incluido el primer día" o "ambos inclusive", hay que sumar uno, y por eso la calculadora también muestra ese número.</p>
+<h3>Ejemplos de plazos comunes</h3>
+<ul>
+<li><strong>Plazo fijo a 30 días:</strong> un plazo fijo hecho el 15 de enero vence el 14 de febrero. Si ese día no es hábil, el banco lo paga el día hábil siguiente. Podés ver cuánto rinde en la <a href="../plazo-fijo/">calculadora de plazo fijo</a>.</li>
+<li><strong>Garantía de 90 días:</strong> una compra del 1 de noviembre tiene garantía hasta el 30 de enero.</li>
+<li><strong>Preaviso de 15 días:</strong> en el período de prueba, el preaviso es de 15 días corridos desde el día siguiente a la notificación.</li>
+</ul>
+<h3>Meses y semanas</h3>
+<p>Los meses no tienen todos el mismo largo, así que el número de meses que muestra la calculadora es aproximado: divide los días por 30,44, que es el promedio de un año. Las semanas sí son exactas: se muestran las semanas completas y los días que sobran.</p>
 </div>
 ''', faq=[
  ('¿Se cuentan el primer y el último día?', 'La calculadora muestra la diferencia entre las dos fechas (sin contar el primer día). Si necesitás incluir los dos extremos, sumale 1.'),
+ ('¿Cuántos días tiene un año?', 'Un año común tiene 365 días y uno bisiesto 366. Los bisiestos son los divisibles por 4, salvo los que terminan en 00 y no son divisibles por 400. 2028 es el próximo bisiesto.'),
+ ('¿Cómo resto días a una fecha?', 'Elegí "Sumar o restar días a una fecha" y escribí el número de días con un signo menos adelante, por ejemplo -30.'),
 ], script='''
 const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 const hoy = new Date(); if (!$('#d0').value) $('#d0').value = iso(hoy);
